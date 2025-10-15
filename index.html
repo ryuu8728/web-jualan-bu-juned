@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dapur Cemilan Bu Juned - Jajanan Tradisional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏠 Dapur Cemilan Bu Juned</h1>
+            <p class="tagline">Jajanan Tradisional Enak & Berkualitas</p>
+        </header>
+
+        <div class="promo-banner">
+            <h3>📦 Minimum Pembelian Rp 10.000</h3>
+            <p>Pesan sekarang dan rasakan kelezatannya!</p>
+        </div>
+
+        <div class="menu-grid">
+            <!-- Risol Mayo -->
+            <div class="menu-card">
+                <div class="menu-image-wrapper">
+                    <img src="risol.jpg" alt="Risol Mayo" class="product-img">
+                </div>
+                <div class="menu-content">
+                    <h3 class="menu-title">Risol Mayo</h3>
+                    <p class="menu-desc">Risol isi sayuran, sosis, dan mayo yang creamy. Renyah di luar, lembut di dalam!</p>
+                    <div class="price-section">
+                        <span class="price">Rp 2.000</span>
+                        <span class="unit">/pcs</span>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn" onclick="decreaseQty(0)">-</button>
+                        <input type="number" id="qty-0" value="0" min="0" readonly>
+                        <button class="qty-btn" onclick="increaseQty(0)">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dadar Gulung -->
+            <div class="menu-card">
+                <div class="menu-image-wrapper">
+                    <img src="dadar-gulung.jpg" alt="Dadar Gulung" class="product-img">
+                </div>
+                <div class="menu-content">
+                    <h3 class="menu-title">Dadar Gulung</h3>
+                    <p class="menu-desc">Dadar gulung pandan isi kelapa manis. Lembut, harum, dan manis alami.</p>
+                    <div class="price-section">
+                        <span class="price">Rp 2.000</span>
+                        <span class="unit">/pcs</span>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn" onclick="decreaseQty(1)">-</button>
+                        <input type="number" id="qty-1" value="0" min="0" readonly>
+                        <button class="qty-btn" onclick="increaseQty(1)">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lemper Ayam -->
+            <div class="menu-card">
+                <div class="menu-image-wrapper">
+                    <img src="lemper.jpg" alt="Lemper Ayam" class="product-img">
+                </div>
+                <div class="menu-content">
+                    <h3 class="menu-title">Lemper Abon</h3>
+                    <p class="menu-desc">Lemper ketan isi abon yang gurih. Bikin nagih!</p>
+                    <div class="price-section">
+                        <span class="price">Rp 2.000</span>
+                        <span class="unit">/pcs</span>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn" onclick="decreaseQty(2)">-</button>
+                        <input type="number" id="qty-2" value="0" min="0" readonly>
+                        <button class="qty-btn" onclick="increaseQty(2)">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kue Pisang -->
+            <div class="menu-card">
+                <div class="menu-image-wrapper">
+                    <img src="kue-pisang.jpg" alt="Kue Pisang" class="product-img">
+                </div>
+                <div class="menu-content">
+                    <h3 class="menu-title">Kue Pisang</h3>
+                    <p class="menu-desc">Kue pisang lembut dengan aroma pisang yang khas. Cocok untuk teman ngopi!</p>
+                    <div class="price-section">
+                        <span class="price">Rp 2.000</span>
+                        <span class="unit">/pcs</span>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn" onclick="decreaseQty(3)">-</button>
+                        <input type="number" id="qty-3" value="0" min="0" readonly>
+                        <button class="qty-btn" onclick="increaseQty(3)">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Puding Mata Sapi -->
+            <div class="menu-card">
+                <div class="menu-image-wrapper">
+                    <img src="puding.jpg" alt="Puding Mata Sapi" class="product-img">
+                </div>
+                <div class="menu-content">
+                    <h3 class="menu-title">Puding Mata Sapi</h3>
+                    <p class="menu-desc">Puding susu. Dingin, manis, dan lezat!</p>
+                    <div class="price-section">
+                        <span class="price">Rp 2.000</span>
+                        <span class="unit">/pcs</span>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn" onclick="decreaseQty(4)">-</button>
+                        <input type="number" id="qty-4" value="0" min="0" readonly>
+                        <button class="qty-btn" onclick="increaseQty(4)">+</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Combro -->
+            <div class="menu-card">
+                <div class="menu-image-wrapper">
+                    <img src="combro.jpg" alt="Combro" class="product-img">
+                </div>
+                <div class="menu-content">
+                    <h3 class="menu-title">Combro</h3>
+                    <p class="menu-desc">Combro singkong isi oncom pedas. Kriuk di luar, pedas di dalam!</p>
+                    <div class="price-section">
+                        <span class="price">Rp 2.000</span>
+                        <span class="unit">/pcs</span>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn" onclick="decreaseQty(5)">-</button>
+                        <input type="number" id="qty-5" value="0" min="0" readonly>
+                        <button class="qty-btn" onclick="increaseQty(5)">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cart Summary -->
+        <div class="cart-summary" id="cartSummary" style="display: none;">
+            <h3>📋 Ringkasan Pesanan</h3>
+            <div id="cartItems"></div>
+            <div class="total-section">
+                <strong>Total:</strong>
+                <strong id="totalPrice">Rp 0</strong>
+            </div>
+            <div class="minimum-warning" id="minimumWarning" style="display: none;">
+                ⚠️ Minimum pembelian Rp 10.000
+            </div>
+            
+            <button class="continue-btn" id="continueBtn" onclick="showCustomerForm()">
+                Lanjutkan Pesanan →
+            </button>
+        </div>
+
+        <!-- Form Data Pemesan (Hidden by default) -->
+        <div class="customer-form-container" id="customerFormContainer" style="display: none;">
+            <div class="form-header">
+                <button class="back-btn" onclick="hideCustomerForm()">← Kembali</button>
+                <h3>📝 Data Pemesan</h3>
+            </div>
+            
+            <div class="customer-form">
+                <div class="form-group">
+                    <label for="customerName">Nama Pemesan *</label>
+                    <input type="text" id="customerName" placeholder="Masukkan nama Anda" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="customerAddress">Alamat Lengkap *</label>
+                    <textarea id="customerAddress" rows="3" placeholder="Jl. Contoh No. 123, RT/RW, Kelurahan, Kecamatan" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="deliveryDate">Tanggal Pengambilan/Pengiriman *</label>
+                    <input type="date" id="deliveryDate" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="deliveryTime">Jam Pengambilan/Pengiriman</label>
+                    <select id="deliveryTime">
+                        <option value="">Pilih waktu...</option>
+                        <option value="08.00 - 10.00">08.00 - 10.00</option>
+                        <option value="10.00 - 12.00">10.00 - 12.00</option>
+                        <option value="12.00 - 14.00">12.00 - 14.00</option>
+                        <option value="14.00 - 16.00">14.00 - 16.00</option>
+                        <option value="16.00 - 18.00">16.00 - 18.00</option>
+                        <option value="18.00 - 20.00">18.00 - 20.00</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="customerNote">Catatan Tambahan (Opsional)</label>
+                    <textarea id="customerNote" rows="2" placeholder="Contoh: Risol jangan terlalu pedas, dll"></textarea>
+                </div>
+            </div>
+
+            <!-- Order Summary in Form -->
+            <div class="order-summary-box">
+                <h4>Ringkasan Pesanan Anda:</h4>
+                <div id="formCartItems"></div>
+                <div class="form-total">
+                    <strong>Total:</strong>
+                    <strong id="formTotalPrice">Rp 0</strong>
+                </div>
+            </div>
+            
+            <button class="checkout-btn" id="checkoutBtn" onclick="checkoutWhatsApp()">
+                <svg class="wa-icon" fill="white" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                Kirim Pesanan via WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
